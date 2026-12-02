@@ -1,0 +1,32 @@
+.auth-logout-button {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border: 1px solid #e3e1ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #5b536f;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.auth-logout-button:hover:not(:disabled) {
+  border-color: #d3ceee;
+  background: #f5f3ff;
+}
+
+.auth-logout-button:focus-visible {
+  outline: 2px solid #6958e8;
+  outline-offset: 2px;
+}
+
+.auth-logout-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
